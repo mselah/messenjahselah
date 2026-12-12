@@ -139,6 +139,12 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(253,249,239,.88);bac
 .vault .wrap{position:relative}
 .vault .eyebrow{color:var(--gold-2)}
 .vault .sec-head p{color:#C9C3AE}
+.phead{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin-bottom:44px;text-align:left}
+.phead .sec-head{margin:0!important}
+.phead figure{margin:0}
+.phead img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);border:4px solid #fff}
+.phead figcaption{font-size:.75rem;color:var(--muted);margin-top:6px;text-align:right}
+@media(max-width:860px){.phead{grid-template-columns:1fr;gap:24px}.phead figure{order:-1}}
 .vhead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-bottom:40px}
 .vhead .sec-head{margin-bottom:0}
 .vhead img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%;border-radius:20px;border:3px solid rgba(232,198,90,.5)}
@@ -307,20 +313,26 @@ footer small.credit a:hover{text-decoration:underline}
 
 <section class="journey" id="journey">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="phead">
+      <div class="sec-head">
       <span class="eyebrow">The Journey Within</span>
       <h2>The Zero Point: MilkJuice</h2>
       <p>A new journey from Messenjah Selah. Coming soon.</p>
+    </div>
+      <figure><img src="images/journey.jpg" alt="Messenjah Selah, black and white portrait" style="object-position:50% 38%" loading="lazy"></figure>
     </div>
   </div>
 </section>
 
 <section id="music">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="phead">
+      <div class="sec-head">
       <span class="eyebrow">Music</span>
       <h2>Songs of Awareness</h2>
       <p>Press play and let the riddim carry the message. Members unlock full albums, unreleased songs and early releases in the Vault.</p>
+    </div>
+      <figure><img src="images/music-live.jpg" alt="Messenjah Selah singing live" style="object-position:50% 22%" loading="lazy"><figcaption>Photo: Digital Harmonics Photography</figcaption></figure>
     </div>
     <div class="music-grid">
       <div class="now">
@@ -341,10 +353,13 @@ footer small.credit a:hover{text-decoration:underline}
 
 <section class="meditate" id="meditation">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="phead">
+      <div class="sec-head">
       <span class="eyebrow">Guided Meditation</span>
       <h2>Return to the Heart</h2>
       <p>Breathe, settle and return to balance. Guided meditations with Selah’s voice over gentle roots riddims.</p>
+    </div>
+      <figure><img src="images/milkjuice.jpg" alt="Golden meditating monk figure in the grass" style="object-position:50% 45%" loading="lazy"></figure>
     </div>
     <div class="cards" id="medCards"></div>
   </div>
@@ -352,10 +367,13 @@ footer small.credit a:hover{text-decoration:underline}
 
 <section class="coach" id="coaching">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="phead">
+      <div class="sec-head">
       <span class="eyebrow">Center True Self Coaching</span>
       <h2>Come Home to Your Own Light</h2>
       <p>Welcome to Center True Self, where inspiration meets transformation. Selah’s mission is to support those whose greatest desire is to follow their heart and rewrite their story as they live it. Trust yourself again.</p>
+    </div>
+      <figure><img src="images/coaching.jpg" alt="Messenjah Selah smiling outdoors" style="object-position:40% 30%" loading="lazy"></figure>
     </div>
     <div class="cards" id="coachCards"></div>
   </div>
@@ -369,7 +387,7 @@ footer small.credit a:hover{text-decoration:underline}
         <h2>Unreleased. Rare. Members Only.</h2>
         <p>Full albums, live recordings, dubs and early releases. Become a member to open the Vault.</p>
       </div>
-      <img src="images/studio.jpg" alt="Messenjah Selah in the studio">
+      <img src="images/products.jpg" alt="Reggae Is Bigga Than Music journal by Messenjah Selah, resting on a guitar" style="object-position:50% 68%">
     </div>
     <div class="vgrid" id="vaultGrid"></div>
     <div style="margin-top:36px"><a href="#join" class="btn btn-gold">🔓 Unlock the Vault</a></div>
@@ -378,10 +396,13 @@ footer small.credit a:hover{text-decoration:underline}
 
 <section id="join">
   <div class="wrap" style="text-align:center">
-    <div class="sec-head" style="margin:0 auto 24px">
+    <div class="phead">
+      <div class="sec-head" style="margin:0 auto 24px">
       <span class="eyebrow">Membership</span>
       <h2>Join the Movement</h2>
       <p>Your membership supports independent roots reggae and gives you the full library of music and meditation.</p>
+    </div>
+      <figure><img src="images/community.jpg" alt="Messenjah Selah pointing toward the viewer" style="object-position:50% 40%" loading="lazy"></figure>
     </div>
     <div class="toggle">
       <button class="on" id="tMonthly" onclick="setBilling('monthly')">Monthly</button>
