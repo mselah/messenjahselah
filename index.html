@@ -52,6 +52,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(253,249,239,.88);bac
 .nav ul{display:flex;gap:26px;list-style:none;align-items:center}
 .nav ul a{text-decoration:none;font-weight:500;color:var(--ink);font-size:.95rem}
 .nav ul a:hover{color:var(--green)}
+@media(max-width:1180px){.nav ul{gap:18px}.nav ul a{font-size:.9rem}}
 .menu-btn{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
 
 /* HERO */
@@ -259,13 +260,12 @@ footer small.credit a:hover{text-decoration:underline}
     <a href="#top" class="brand"><span class="mark"></span>Messenjah Selah</a>
     <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
     <ul id="menu">
+      <li><a href="#journey">Your Journey Begins</a></li>
       <li><a href="#music">Music</a></li>
-      <li><a href="#meditation">Meditation</a></li>
-      <li><a href="#teachings">Teachings</a></li>
+      <li><a href="#meditation">MilkJuice</a></li>
       <li><a href="#coaching">Coaching</a></li>
-      <li><a href="#vault">The Vault</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#join" class="btn btn-gold btn-sm">Join</a></li>
+      <li><a href="#vault">Products</a></li>
+      <li><a href="#join" class="btn btn-gold btn-sm">Community</a></li>
     </ul>
   </div>
 </header>
@@ -305,6 +305,16 @@ footer small.credit a:hover{text-decoration:underline}
   </div>
 </section>
 
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The Journey Within</span>
+      <h2>The Zero Point: MilkJuice</h2>
+      <p>A new journey from Messenjah Selah. Coming soon.</p>
+    </div>
+  </div>
+</section>
+
 <section id="music">
   <div class="wrap">
     <div class="sec-head">
@@ -337,17 +347,6 @@ footer small.credit a:hover{text-decoration:underline}
       <p>Breathe, settle and return to balance. Guided meditations with Selah’s voice over gentle roots riddims.</p>
     </div>
     <div class="cards" id="medCards"></div>
-  </div>
-</section>
-
-<section class="teach" id="teachings">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Teachings</span>
-      <h2>Wisdom for Daily Living</h2>
-      <p>Reflections on unity, balance, faith and the power of choice. Because reggae is a way of life.</p>
-    </div>
-    <div class="cards" id="teachCards"></div>
   </div>
 </section>
 
@@ -622,6 +621,7 @@ function renderMeds(){
     </div>`).join("");
 }
 function renderTeach(){
+  if(!$("teachCards")) return;
   $("teachCards").innerHTML = TEACHINGS.map(t=>`
     <div class="card">
       <div class="icon">${t.icon}</div>
