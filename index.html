@@ -6,7 +6,7 @@
 <title>Messenjah Selah | Reggae Is Bigga Than Music</title>
 <meta name="description" content="Messenjah Selah (DivinityOne): musical healer, meditation guide and heart-space mindset coach. Roots reggae, guided meditation and teachings. You are worthy of Divinity!">
 <meta property="og:title" content="Messenjah Selah | Reggae Is Bigga Than Music">
-<meta property="og:description" content="Roots reggae, guided meditation, teachings and the Music Vault.">
+<meta property="og:description" content="Roots reggae, guided meditation, teachings and the Music Portal.">
 <meta property="og:image" content="https://messenjahselah.com/images/cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -274,7 +274,7 @@ footer small.credit a:hover{text-decoration:underline}
       <li><a href="#music">Music</a></li>
       <li><a href="#meditation">MilkJuice</a></li>
       <li><a href="#coaching">Coaching</a></li>
-      <li><a href="#vault">Products</a></li>
+      <li><a href="#portal">Products</a></li>
       <li><a href="#join" class="btn btn-gold btn-sm">Community</a></li>
     </ul>
   </div>
@@ -295,7 +295,7 @@ footer small.credit a:hover{text-decoration:underline}
     </div>
     <div class="portrait">
       <img src="images/selah-stage.jpg" alt="Messenjah Selah on stage in an orange beret, holding a microphone" style="object-position:74% 40%">
-      <div class="badge"><span class="dot"></span>New music in the Vault</div>
+      <div class="badge"><span class="dot"></span>New music in the Portal</div>
     </div>
   </div>
 </section>
@@ -334,13 +334,13 @@ footer small.credit a:hover{text-decoration:underline}
       <div class="sec-head">
       <span class="eyebrow">Music</span>
       <h2>Songs of Awareness</h2>
-      <p>Press play and let the riddim carry the message. Members unlock full albums, unreleased songs and early releases in the Vault.</p>
+      <p>Press play and let the riddim carry the message. Members unlock full albums, unreleased songs and early releases in the Portal.</p>
     </div>
       <figure><img src="images/music-live.jpg" alt="Messenjah Selah singing live" style="object-position:50% 22%" loading="lazy"><figcaption>Photo: Digital Harmonics Photography</figcaption></figure>
     </div>
     <div class="music-grid">
       <div class="now">
-        <div class="cover"><div class="disc" id="disc"></div><img src="images/cover.jpg" alt="Messenjah Selah: Reggae is bigga than music"></div>
+        <div class="cover"><div class="disc" id="disc"></div><img src="images/cover-art.jpg" alt="Messenjah Selah album cover: illustration of Selah in profile wearing headphones"></div>
         <h3 id="nowTitle">Select a song</h3>
         <p class="sub" id="nowSub">Messenjah Selah</p>
         <div style="text-align:center"><button class="btn btn-green" onclick="togglePlay()" id="bigPlay">▶ Play</button></div>
@@ -383,18 +383,18 @@ footer small.credit a:hover{text-decoration:underline}
   </div>
 </section>
 
-<section class="vault" id="vault">
+<section class="vault" id="portal">
   <div class="wrap">
     <div class="vhead">
       <div class="sec-head">
-        <span class="eyebrow">The Music Vault</span>
+        <span class="eyebrow">The Music Portal</span>
         <h2>Unreleased. Rare. Members Only.</h2>
-        <p>Full albums, live recordings, dubs and early releases. Become a member to open the Vault.</p>
+        <p>Full albums, live recordings, dubs and early releases. Become a member to open the Portal.</p>
       </div>
-      <img src="images/products.jpg" alt="Reggae Is Bigga Than Music journal by Messenjah Selah, resting on a guitar" style="object-position:50% 68%">
+      <img src="images/portal-logo.jpg" alt="Reggae Is Bigga Than Music, Messenjah Selah logo" style="object-position:50% 50%">
     </div>
     <div class="vgrid" id="vaultGrid"></div>
-    <div style="margin-top:36px"><a href="#join" class="btn btn-gold">🔓 Unlock the Vault</a></div>
+    <div style="margin-top:36px"><a href="#join" class="btn btn-gold">🔓 Unlock the Portal</a></div>
   </div>
 </section>
 
@@ -505,7 +505,7 @@ footer small.credit a:hover{text-decoration:underline}
 <div class="player">
   <div class="bar" id="seek"><div class="fill" id="fill"></div></div>
   <div class="wrap">
-    <div class="pinfo"><img class="art" src="images/cover.jpg" alt=""><div style="min-width:0"><b id="pTitle">Messenjah Selah</b><small id="pSub">Press play</small></div></div>
+    <div class="pinfo"><img class="art" src="images/cover-art-sm.jpg" alt=""><div style="min-width:0"><b id="pTitle">Messenjah Selah</b><small id="pSub">Press play</small></div></div>
     <div class="ctrls">
       <button class="sk" onclick="prev()" aria-label="Previous">⏮</button>
       <button class="play" id="pPlay" onclick="togglePlay()" aria-label="Play">▶</button>
@@ -523,7 +523,7 @@ footer small.credit a:hover{text-decoration:underline}
     <button class="x" onclick="closeModal()">×</button>
     <div class="ic">🔒</div>
     <h3>Members Only</h3>
-    <p id="lockMsg">This is part of the Vault. Join to unlock the full library of music and meditation.</p>
+    <p id="lockMsg">This is part of the Portal. Join to unlock the full library of music and meditation.</p>
     <a href="#join" class="btn btn-gold" onclick="closeModal()">See Memberships</a>
   </div>
 </div>
@@ -595,7 +595,7 @@ const TIERS = [
   { name:"Free", m:"0", y:"0", key:"free", cta:"Get Free Updates",
     feats:["Free songs & 1 meditation","Weekly affirmation email","Teachings & news"] },
   { name:"Roots", m:"5", y:"50", key:"roots", cta:"Join Roots", feat:true,
-    feats:["Everything in Free","Full guided meditation library","Full Music Vault access","Early access to new releases"] },
+    feats:["Everything in Free","Full guided meditation library","Full Music Portal access","Early access to new releases"] },
   { name:"Inner Circle", m:"15", y:"150", key:"circle", cta:"Join the Inner Circle",
     feats:["Everything in Roots","Monthly live teaching session","Exclusive downloads","Name in album credits","Members-only merch discount"] },
 ];
@@ -717,7 +717,7 @@ function load(item){
 }
 function playIndex(i){
   const t=TRACKS[i]; if(!t) return;
-  if(!t.free){ openLock("“"+t.title+"” is in the Vault. Become a member to listen."); return; }
+  if(!t.free){ openLock("“"+t.title+"” is in the Portal. Become a member to listen."); return; }
   queue=TRACKS; qi=i; load(t);
 }
 function playMed(i){ queue=MEDITATIONS; qi=i; load({...MEDITATIONS[i], sub:"Guided Meditation · "+MEDITATIONS[i].dur}); }
